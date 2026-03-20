@@ -168,13 +168,6 @@ Admin
 
 ---
 
-### Entregadores
-
-- Cadastro e listagem
-- Controle de disponibilidade em tempo real
-
----
-
 ### Produtos
 
 - CRUD completo de produtos
@@ -202,7 +195,6 @@ Admin
 
 - Tema claro e escuro
 - Feedback visual de erros e ações
-- Interface responsiva e organizada
 
 ---
 

@@ -7,3 +7,5 @@ build/
 .DS_Store
 coverage/
 .turbo/
+backend/src/infrasctructure/generated
+.vscode

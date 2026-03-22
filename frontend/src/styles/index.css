@@ -1,0 +1,38 @@
+:root {
+  --bg: #f7fbff;
+  --bg-secondary: #d6e6ff;
+  --text-primary: #0b1f3a;
+  --text-link: #1371ec;
+  --text-secondary: #3a5a7a;
+  --border: #d6e6ff;
+}
+
+[data-theme="dark"] {
+  --bg: #0b1220;
+  --bg-secondary: #13274e;
+  --text-primary: #ffffff;
+  --text-link: #ffffff;
+  --text-secondary: #a0aec0;
+  --border: #2d3748;
+}
+
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  font-family: "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS", sans-serif;
+}
+
+html,
+body,
+:root {
+  background: var(--bg);
+  color: var(--text-primary);
+  height: 100%;
+}
+
+p,
+span,
+li {
+  color: var(--text-secondary);
+}
